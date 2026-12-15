@@ -1,0 +1,1 @@
+{"name": "Betty Works Calendar", "short_name": "Calendar", "id": "./", "start_url": "./index.html", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#fcf5e8", "theme_color": "#fcf5e8", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
